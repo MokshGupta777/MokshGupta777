@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Moksh Gupta</h1>
-<h3 align="center">SDET / QA Automation Engineer | Playwright | Cypress | CI/CD</h3>
+<h3 align="center">SDET / QA Automation Engineer | Playwright | Selenium | CI/CD</h3>
 
 ---
 
 ## 🚀 About Me
-- 💼 SDET / QA Automation Engineer with **1.8+ years of experience**
-- ⚡ Specialized in **building scalable automation frameworks (Cypress & Playwright)**
+- 💼 SDET / QA Automation Engineer with **2+ years of experience**
+- ⚡ Specialized in **building scalable automation frameworks (Selenium & Playwright)**
 - 🔁 Experienced in **CI/CD-integrated testing (Jenkins, GitHub Actions, GitLab CI)**
 - 🧪 Strong in **E2E, API, and regression testing for enterprise ERP systems**
 - 📍 Based in Delhi NCR, India
@@ -14,7 +14,7 @@
 
 ## 🏗️ Current Work
 - 🧪 Building **Playwright + TypeScript automation framework (Clean Architecture)**
-- 🔁 Migrating from **Cypress (JS) → Playwright (TS)**
+- 🔁 Migrating from **Selenium (Java) → Playwright (TS)**
 - 📊 Implementing **Allure & Playwright reporting**
 - ⚙️ Working with **CI/CD pipelines and parallel execution**
 
@@ -42,7 +42,7 @@
 
 ### 🔹 Automation & Testing
 - Playwright (TypeScript)
-- Cypress (JavaScript)
+- Selenium (Java)
 - E2E, Functional, Regression & API Testing
 - Page Object Model (POM)
 - API Testing (Postman)
