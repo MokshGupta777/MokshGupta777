@@ -1,212 +1,202 @@
- 
-<h1 align="center">⚡ MOKSH GUPTA</h1>
+&#x20;\<h1 align="center">MOKSH GUPTA\</h1>
 
-<h3 align="center">
-  Automation Engineer · AI Builder · Tool Developer
-</h3>
+\<h3 align="center">Automation Engineer | AI Builder | Tool Developer\</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AUTOMATION-ENGINEER-39FF14?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/AI-POWERED%20BUILDER-39FF14?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/OPEN%20SOURCE-ENTHUSIAST-39FF14?style=for-the-badge&labelColor=000000" />
-</p>
+\<p align="center">
+&#x20; \<b>BUILD • AUTOMATE • INNOVATE\</b>
+\</p>
 
-<p align="center">
-  <a href="https://github.com/MokshGupta777">
-    <img src="https://komarev.com/ghpvc/?username=MokshGupta777&style=flat-square&color=39FF14&label=PROFILE+VIEWS" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/MokshGupta777](https://github.com/MokshGupta777)">GitHub\</a>
+&#x20; \&nbsp; | \&nbsp;
+&#x20; \<a href="[https://linkedin.com/in/mokshgupta22](https://linkedin.com/in/mokshgupta22)">LinkedIn\</a>
+&#x20; \&nbsp; | \&nbsp;
+&#x20; \<a href="mailto\:mokshgupta2025\@gmail.com">Email\</a>
+\</p>
 
 ---
 
-## 🟢 SYSTEM PROFILE
+## 🟢 ABOUT ME
 
-```text
-> Initializing developer profile...
-> Identity       : Moksh Gupta
-> Role           : Automation Engineer
-> Specialization : Test Automation & Framework Engineering
-> AI Focus       : AI-powered tools and workflow automation
-> Core Stack     : Playwright | Cypress | TypeScript
-> Mindset        : Build. Automate. Optimize.
-> Status         : Always building something useful.
-```
+I'm Moksh Gupta, an Automation Engineer passionate about building scalable automation frameworks, intelligent tools, and AI-powered solutions.
 
-I build automation frameworks, intelligent tools, and practical solutions that eliminate repetitive work.
+I enjoy solving practical engineering problems through clean architecture, reusable components, scripting, and workflow automation.
 
-My focus is on combining **test automation, software engineering, and AI** to create scalable systems and useful developer tools.
+My interests combine three areas:
+
+- **Test Automation:** Building reliable and maintainable automation frameworks.
+- **AI & Automation:** Exploring AI-powered applications and automated workflows.
+- **Tool Development:** Creating useful scripts, utilities, and developer-focused tools.
+
+> My approach: Automate repetitive work. Build smarter systems. Keep improving.
 
 ---
 
-## 🎮 PLAY ZONE
+## 🎮 PLAY MY SNAKE GAME
 
-<p align="center">
-  <a href="https://mokshgupta777.github.io/snake-game/">
-    <img src="https://img.shields.io/badge/🐍_PLAY_SNAKE_GAME-START_GAME-39FF14?style=for-the-badge&labelColor=050505" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://mokshgupta777.github.io/MokshGupta777/](https://mokshgupta777.github.io/MokshGupta777/)">
+&#x20;   \<b>▶ OPEN SNAKE ARCADE\</b>
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <b>Take a break. Challenge your reflexes. Beat your high score.</b>
-</p>
+\<p align="center">
+&#x20; A responsive Snake Game built with pure HTML, CSS and JavaScript.
+\</p>
+
+\<p align="center">
+&#x20; \<code>Keyboard Controls\</code> \&nbsp;
+&#x20; \<code>Mobile Controls\</code> \&nbsp;
+&#x20; \<code>Score Tracking\</code> \&nbsp;
+&#x20; \<code>High Score\</code>
+\</p>
 
 ---
 
 ## ⚙️ WHAT I BUILD
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧪 Test Automation
-- Playwright automation
-- Cypress automation
-- Scalable test frameworks
-- UI & API testing
-- Reusable test architecture
-- CI/CD integration
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI & Automation
-- AI Video Generation Engine
-- Social Media Automation
-- Workflow automation tools
-- AI-powered utilities
-- Custom scripts and tools
-- Process optimization
-
-</td>
-</tr>
-</table>
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🧪 TEST AUTOMATION\</h3>
+&#x20;     \<ul>
+&#x20;       \<li>Playwright Automation\</li>
+&#x20;       \<li>Cypress Automation\</li>
+&#x20;       \<li>UI & API Testing\</li>
+&#x20;       \<li>Scalable Test Frameworks\</li>
+&#x20;       \<li>Reusable Test Components\</li>
+&#x20;       \<li>CI/CD Integration\</li>
+&#x20;     \</ul>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🤖 AI & AUTOMATION\</h3>
+&#x20;     \<ul>
+&#x20;       \<li>AI Video Generation\</li>
+&#x20;       \<li>Social Media Automation\</li>
+&#x20;       \<li>Workflow Automation\</li>
+&#x20;       \<li>AI-powered Utilities\</li>
+&#x20;       \<li>Custom Scripts & Tools\</li>
+&#x20;       \<li>Process Optimization\</li>
+&#x20;     \</ul>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🏗️ FRAMEWORK ENGINEERING\</h3>
+&#x20;     \<ul>
+&#x20;       \<li>Framework Architecture\</li>
+&#x20;       \<li>Page Object Model\</li>
+&#x20;       \<li>Custom Fixtures\</li>
+&#x20;       \<li>Parallel Execution\</li>
+&#x20;       \<li>Data-driven Testing\</li>
+&#x20;     \</ul>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🛠️ TOOL DEVELOPMENT\</h3>
+&#x20;     \<ul>
+&#x20;       \<li>Developer Utilities\</li>
+&#x20;       \<li>Automation Scripts\</li>
+&#x20;       \<li>Reusable Components\</li>
+&#x20;       \<li>Custom Engineering Solutions\</li>
+&#x20;       \<li>Productivity Tools\</li>
+&#x20;     \</ul>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
 ---
 
-## 🛠️ TECH ARSENAL
+## 🛠️ TECHNOLOGY STACK
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,playwright,cypress,html,css,nodejs" />
-</p>
+**Languages**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,jenkins,mysql,vscode,postman" />
-</p>
+`TypeScript` `JavaScript` `Python` `SQL`
 
-### Core Engineering Concepts
+**Automation & Testing**
 
-`Page Object Model` · `Custom Fixtures` · `Reusable Components` · `Parallel Execution` · `Data-Driven Testing` · `UI/API Testing` · `OOP` · `SDLC/STLC` · `Agile/Scrum`
+`Playwright` `Cypress` `Postman` `Allure`
+
+**DevOps & CI/CD**
+
+`Git` `GitHub Actions` `GitLab CI/CD` `Jenkins` `Docker`
+
+**Database & Development Tools**
+
+`MySQL` `VS Code`
+
+**Engineering Concepts**
+
+`OOP` `POM` `Custom Fixtures` `Reusable Components` `Parallel Execution` `UI Testing` `API Testing` `Data-driven Testing` `SDLC` `STLC` `Agile` `Scrum`
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01. Playwright Clean Architecture Framework
 
-### 🎭 Playwright Clean Architecture Framework
+A TypeScript-based Playwright framework focused on clean architecture, maintainability, reusable components, and scalable test automation.
 
-A structured Playwright automation framework focused on maintainability, reusable components, and scalable test architecture.
+**Technologies:** TypeScript · Playwright
 
-**Tech:** TypeScript · Playwright
+[View Repository →](https://github.com/MokshGupta777/playwright-clean-architecture-framework)
 
-<a href="https://github.com/MokshGupta777/playwright-clean-architecture-framework">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-39FF14?style=for-the-badge&labelColor=000000" />
-</a>
+### 02. AI Video Generation Engine
 
-</td>
-<td width="50%" valign="top">
+Exploring automated video creation workflows powered by AI technologies.
 
-### 🤖 AI Video Generation Engine
+**Focus:** AI · Video Generation · Workflow Automation
 
-An AI-focused project exploring automated video creation workflows.
+*Add the project repository link when it is published.*
 
-**Focus:** AI · Automation · Video Generation
+### 03. Social Media Automation
 
-<sub>Project in development / add repository link when available.</sub>
+Developing automation scripts and workflows to simplify repetitive social media operations.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Focus:** JavaScript · Scripting · Workflow Automation
 
-### 📱 Social Media Automation
+*Add the project repository link when it is published.*
 
-Automation scripts and workflows designed to reduce repetitive social media tasks.
+### 04. Developer Tools & Frameworks
 
-**Focus:** Scripting · Workflow Automation
+Building practical utilities, reusable components, and custom automation solutions.
 
-<sub>Project in development / add repository link when available.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧰 Developer Tools & Frameworks
-
-Building reusable tools, utilities, and automation frameworks to solve practical engineering problems.
-
-**Focus:** Tool Development · Framework Design
-
-<sub>More projects coming soon.</sub>
-
-</td>
-</tr>
-</table>
+**Focus:** Tool Development · Framework Design · Engineering
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 📈 ENGINEERING HIGHLIGHTS
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MokshGupta777&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=39FF14&icon_color=39FF14&text_color=FFFFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MokshGupta777&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=39FF14&text_color=FFFFFF" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MokshGupta777&theme=chartreuse-dark&hide_border=true&background=050505&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" />
-</p>
-
----
-
-## 🐍 CONTRIBUTION ACTIVITY
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MokshGupta777/MokshGupta777/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-</p>
+| Area                  |       Achievement |
+| --------------------- | ----------------: |
+| Regression Coverage   |         20% → 95% |
+| Application Coverage  |         50+ pages |
+| CI Pipeline Runtime   |  9 hours → 1 hour |
+| Automation Frameworks | 1,200+ test cases |
+| Test Flakiness        |    Reduced by 40% |
+| REST API Testing      |     25+ endpoints |
 
 ---
 
 ## 🎯 CURRENT FOCUS
 
-```text
-[✓] Building scalable automation frameworks
-[✓] Exploring AI-powered automation
-[→] Developing useful developer tools
-[→] Improving framework architecture
-[→] Creating practical automation solutions
-```
+- Building scalable Playwright automation frameworks.
+- Exploring practical AI-powered applications.
+- Developing useful automation tools and scripts.
+- Improving software architecture and code quality.
+- Combining AI with automation to solve real problems.
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 🤝 LET'S CONNECT
 
-<p align="center">
-  <a href="https://github.com/MokshGupta777">
-    <img src="https://img.shields.io/badge/GitHub-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=050505" />
-  </a>
-  <a href="https://linkedin.com/in/mokshgupta22">
-    <img src="https://img.shields.io/badge/LinkedIn-39FF14?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=050505" />
-  </a>
-  <a href="mailto:mokshgupta2025@gmail.com">
-    <img src="https://img.shields.io/badge/Email-39FF14?style=for-the-badge&logo=gmail&logoColor=black&labelColor=050505" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/MokshGupta777](https://github.com/MokshGupta777)">GitHub Profile\</a>
+&#x20; \&nbsp; • \&nbsp;
+&#x20; \<a href="[https://linkedin.com/in/mokshgupta22](https://linkedin.com/in/mokshgupta22)">LinkedIn\</a>
+&#x20; \&nbsp; • \&nbsp;
+&#x20; \<a href="mailto\:mokshgupta2025\@gmail.com">Email Me\</a>
+\</p>
 
----
+\<p align="center">   \<b>⚡ AUTOMATE THE BORING. BUILD THE EXTRAORDINARY.\</b> \</p>
 
-<p align="center">
-  <b>⚡ AUTOMATE THE BORING. BUILD THE EXTRAORDINARY.</b>
-  <br/>
-  <sub>Designed with logic. Built with curiosity. Powered by automation.</sub>
-</p>
+\<p align="center">   \<sub>Designed with logic. Built with curiosity. Powered by automation.\</sub> \</p>
