@@ -1,112 +1,127 @@
-<div align="center">
+ <h1 align="center">Hi 👋, I'm Moksh Gupta</h1>
+<h3 align="center">Software Engineer | Test Automation | Playwright | Cypress | TypeScript</h3>
 
-# 🟢 MOKSH GUPTA
-
-### AUTOMATION ENGINEER&nbsp; · &nbsp;AI BUILDER&nbsp; · &nbsp;TOOL DEVELOPER
-
-**BUILD SMART. AUTOMATE BETTER. SHIP WITH PURPOSE.**
-
-[GitHub](https://github.com/MokshGupta777) &nbsp; • &nbsp; [LinkedIn](https://linkedin.com/in/mokshgupta22) &nbsp; • &nbsp; [Email](mailto:mokshgupta2025@gmail.com)
-
-</div>
-
----
-
-### 🟩 01 / PROFILE
-
-I'm a software engineer focused on **test automation, framework engineering, and practical developer tools**.
-
-I build maintainable automation systems, simplify repetitive workflows, and explore useful applications of AI. My approach is grounded in clean architecture, reusable components, and solving real engineering problems.
-
-| CORE AREA | WHAT I WORK ON |
-|:--|:--|
-| **Test Automation** | Playwright, Cypress, UI & API testing |
-| **Framework Design** | POM, custom fixtures, reusable components |
-| **AI & Workflows** | AI-powered tools, video and social-media automation |
-| **Tool Development** | Scripts, utilities, process automation |
+<p align="center">
+  <a href="https://github.com/MokshGupta777">
+    <img src="https://img.shields.io/badge/GitHub-MokshGupta777-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/mokshgupta22">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mokshgupta2025@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-### 🟩 02 / SNAKE ARCADE
+## 🚀 About Me
 
-<div align="center">
-
-**A CLASSIC GAME. BUILT FROM SCRATCH.**
-
-A responsive Snake game made with vanilla HTML, CSS and JavaScript — hosted from this same repository.
-
-**[▶ LAUNCH SNAKE ARCADE](https://mokshgupta777.github.io/MokshGupta777/)**
-
-<sub>DESKTOP: ARROW KEYS / WASD &nbsp; · &nbsp; MOBILE: SWIPE / DIRECTION BUTTONS</sub>
-
-</div>
+- 💼 Software Engineer at **Dayal Infosystem**
+- 🧪 Specialized in **Test Automation and Software Quality Engineering**
+- ⚡ Building scalable automation frameworks using **Playwright, TypeScript, and Cypress**
+- 🔁 Experienced in **CI/CD integration, Docker-based parallel execution, and test reporting**
+- 🔌 Hands-on experience with **REST API, E2E, functional, and regression testing**
+- 📍 Delhi, India
 
 ---
 
-### 🟩 03 / TECHNOLOGY STACK
+## 🛠️ Tech Stack
 
-| CATEGORY | TOOLS & TECHNOLOGIES |
-|:--|:--|
-| **Languages** | TypeScript · JavaScript · Python · SQL |
-| **Automation** | Playwright · Cypress · Postman · Allure |
-| **CI/CD & DevOps** | Git · GitHub Actions · GitLab CI/CD · Jenkins · Docker |
-| **Database & IDE** | MySQL · VS Code |
-| **Practices** | OOP · POM · Data-Driven Testing · Parallel Execution · SDLC/STLC · Agile/Scrum |
+### Automation & Testing
 
----
+<p>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
-### 🟩 04 / FEATURED PROJECT
+### CI/CD & DevOps
 
-#### [Playwright Clean Architecture Framework ↗](https://github.com/MokshGupta777/playwright-clean-architecture-framework)
+<p>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI/CD" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-A TypeScript + Playwright framework designed around clean structure, maintainability, reusable components, and scalable test automation.
+### Tools & Database
 
-<sub>STACK: TYPESCRIPT · PLAYWRIGHT</sub>
+<p>
+  <img src="https://img.shields.io/badge/Allure_Reports-FF6A00?style=for-the-badge&logo=allure&logoColor=white" alt="Allure Reports" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+</p>
 
----
-
-### 🟩 05 / BUILDING & EXPLORING
-
-| PROJECT AREA | DIRECTION |
-|:--|:--|
-| **AI Video Generation Engine** | Automated AI-assisted video creation workflows |
-| **Social Media Automation** | Scripts and workflows for repetitive tasks |
-| **Developer Tools** | Practical utilities and reusable automation components |
-
-<sub>These are active areas of exploration, not claims of published repositories.</sub>
-
----
-
-### 🟩 06 / ENGINEERING IMPACT
-
-| METRIC | RESULT |
-|:--|--:|
-| Regression coverage | **20% → 95%** |
-| Application coverage | **50+ pages** |
-| CI pipeline runtime | **9 hours → 1 hour** |
-| Automated test cases | **1,200+** |
-| Test flakiness | **40% reduction** |
-| REST API endpoints tested | **25+** |
+**Core Concepts:** Page Object Model (POM) · Custom Fixtures · Reusable Components · Parallel Execution · UI/API Testing · Data-Driven Testing · SDLC/STLC · Agile/Scrum · OOP
 
 ---
 
-### 🟩 07 / CURRENT FOCUS
+## 📈 Key Achievements
 
-- Building scalable and maintainable Playwright frameworks.
-- Improving end-to-end and API test reliability.
-- Exploring practical AI-powered applications.
-- Creating useful scripts and developer tools.
+- 📊 Expanded regression test coverage from **20% to 95% across 50+ pages**
+- ⚡ Reduced CI/CD pipeline runtime by **89% (9 hours → 1 hour)**
+- 🧪 Built Playwright and Cypress automation frameworks covering **1,200+ test cases**
+- 🛡️ Reduced test flakiness by **40%** through hybrid UI/API testing and strict test isolation
+- 🔌 Validated **25+ REST API endpoints** using Playwright and Postman
+- 🤝 Collaborated with a team of **4 QA engineers** on scalable automation solutions
 
 ---
 
-<div align="center">
+## 💻 Featured Project
 
-### 🟢 LET'S CONNECT
+### [Playwright Clean Architecture Framework](https://github.com/MokshGupta777/playwright-clean-architecture-framework)
 
-[GitHub](https://github.com/MokshGupta777) &nbsp; • &nbsp; [LinkedIn](https://linkedin.com/in/mokshgupta22) &nbsp; • &nbsp; [Email](mailto:mokshgupta2025@gmail.com)
+A modular Playwright automation framework built for maintainability, reusability, and scalable test execution.
 
-**AUTOMATE THE REPETITIVE. ENGINEER THE RELIABLE. BUILD THE USEFUL.**
+- 🧩 Page Objects, Flow Layer, Fixtures, and Assertions Layer
+- ⚙️ GitHub Actions CI integration
+- 📊 Allure and Playwright reporting
+- 🔧 Environment-based configuration
+- 🚀 Reusable components and maintainable test architecture
 
-<sub>DESIGNED WITH LOGIC · BUILT WITH CURIOSITY · POWERED BY AUTOMATION</sub>
+---
 
-</div>
+## 💼 Professional Experience
+
+### Software Engineer | Dayal Infosystem
+
+**April 2025 – Present · Delhi, India**
+
+- Architected Playwright and Cypress automation frameworks using modular architecture, POM, and custom fixtures.
+- Expanded regression coverage across 50+ pages and optimized CI/CD execution with Docker-based parallel testing.
+- Developed hybrid UI/API testing solutions to improve test reliability.
+- Validated REST API endpoints and integrated automated reports into CI/CD workflows.
+
+### Trainee Software Engineer | Dayal Infosystem
+
+**November 2024 – March 2025 · Delhi, India**
+
+- Executed 2,500+ test cases across functional, smoke, regression, and E2E testing.
+- Prepared test plans, scenarios, and test cases based on business requirements.
+- Logged and tracked defects in Jira and supported integration testing and release validation.
+
+---
+
+## 🎓 Education
+
+**B.Tech in Computer Science and Engineering**  
+Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow  
+2020 – 2024
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: [Moksh Gupta](https://linkedin.com/in/mokshgupta22)
+- 💻 GitHub: [MokshGupta777](https://github.com/MokshGupta777)
+- 📧 Email: [mokshgupta2025@gmail.com](mailto:mokshgupta2025@gmail.com)
+
+---
+
+<p align="center">
+  <i>Building reliable software through scalable test automation.</i>
+</p>
