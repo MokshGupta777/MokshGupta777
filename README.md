@@ -1,90 +1,93 @@
- <div align="center">
+ <h1 align="center">Hi 👋, I'm Moksh Gupta</h1>
+<h3 align="center">Software Engineer | Test Automation | Playwright | Cypress | TypeScript | Python</h3>
 
-# 👋 Hi, I'm Moksh Gupta
-
-### Software Engineer | Test Automation | Playwright | Cypress | TypeScript | Python
-
-<img src="https://img.shields.io/badge/EXPERIENCE-APR_2025--DEC_2026-00FF88?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/FOCUS-TEST_AUTOMATION-00FF88?style=for-the-badge&labelColor=0D1117" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-MokshGupta777-00FF88?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/MokshGupta777)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00FF88?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://linkedin.com/in/mokshgupta22)
-[![Email](https://img.shields.io/badge/Email-Contact-00FF88?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:mokshgupta2025@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MokshGupta777">
+    <img src="https://img.shields.io/badge/GitHub-MokshGupta777-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/mokshgupta22">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mokshgupta2025@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-## 🟢 ABOUT ME
+## 🚀 About Me
 
 - 💼 Software Engineer at **Dayal Infosystem**
-- 🚀 Experience: **April 2025 – December 2026**
-- 🧪 Specialized in **Test Automation & Software Quality Engineering**
-- ⚡ Building scalable automation frameworks using **Playwright, Cypress, TypeScript & Python**
-- 🔄 Experienced in **CI/CD, Docker-based parallel execution & automated reporting**
-- 🔌 Hands-on experience with **REST API, E2E, Functional & Regression Testing**
+- 📅 Professional Experience: **April 2025 – December 2026**
+- 🧪 Specialized in **Test Automation and Software Quality Engineering**
+- ⚡ Building scalable automation frameworks using **Playwright, TypeScript, Cypress, and Python**
+- 🔁 Experienced in **CI/CD integration, Docker-based parallel execution, and test reporting**
+- 🔌 Hands-on experience with **REST API, E2E, functional, and regression testing**
 - 📍 Delhi, India
 
 ---
 
-## ⚡ TECH STACK
+## 🛠️ Tech Stack
 
-### 🧪 Automation & Programming
+### Automation & Testing
 
-![Playwright](https://img.shields.io/badge/Playwright-00FF88?style=for-the-badge&logo=playwright&logoColor=black)
-![Cypress](https://img.shields.io/badge/Cypress-00FF88?style=for-the-badge&logo=cypress&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-00FF88?style=for-the-badge&logo=typescript&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-00FF88?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-00FF88?style=for-the-badge&logo=python&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-00FF88?style=for-the-badge&logo=postman&logoColor=black)
+<p>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
-### 🔧 CI/CD & DevOps
+### CI/CD & DevOps
 
-![Jenkins](https://img.shields.io/badge/Jenkins-00FF88?style=for-the-badge&logo=jenkins&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-00FF88?style=for-the-badge&logo=githubactions&logoColor=black)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-00FF88?style=for-the-badge&logo=gitlab&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-00FF88?style=for-the-badge&logo=docker&logoColor=black)
+<p>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI/CD" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-### 🛠️ Tools & Database
+### Tools & Database
 
-![Allure](https://img.shields.io/badge/Allure_Reports-00FF88?style=for-the-badge&logo=allure&logoColor=black)
-![Git](https://img.shields.io/badge/Git-00FF88?style=for-the-badge&logo=git&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-00FF88?style=for-the-badge&logo=mysql&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-00FF88?style=for-the-badge&logo=visualstudiocode&logoColor=black)
+<p>
+  <img src="https://img.shields.io/badge/Allure_Reports-FF6A00?style=for-the-badge&logo=allure&logoColor=white" alt="Allure Reports" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+</p>
 
 **Core Concepts:** Page Object Model (POM) · Custom Fixtures · Reusable Components · Parallel Execution · UI/API Testing · Data-Driven Testing · SDLC/STLC · Agile/Scrum · OOP
 
 ---
 
-## 📊 KEY ACHIEVEMENTS
+## 📈 Key Achievements
 
-| Achievement | Impact |
-|---|---:|
-| Regression Test Coverage | **20% → 95%** |
-| Pages Covered | **50+** |
-| CI/CD Pipeline Optimization | **89% Faster** |
-| Pipeline Runtime | **9 Hours → 1 Hour** |
-| Automated Test Cases | **1,200+** |
-| Test Flakiness Reduction | **40%** |
-| REST API Endpoints Validated | **25+** |
+- 📊 Expanded regression test coverage from **20% to 95% across 50+ pages**
+- ⚡ Reduced CI/CD pipeline runtime by **89% (9 hours → 1 hour)**
+- 🧪 Built Playwright and Cypress automation frameworks covering **1,200+ test cases**
+- 🛡️ Reduced test flakiness by **40%** through hybrid UI/API testing and strict test isolation
+- 🔌 Validated **25+ REST API endpoints** using Playwright and Postman
+- 🤝 Collaborated with a team of **4 QA engineers** on scalable automation solutions
 
 ---
 
-## 💻 FEATURED PROJECT
+## 💻 Featured Project
 
-### 🟢 [Playwright Clean Architecture Framework](https://github.com/MokshGupta777/playwright-clean-architecture-framework)
+### [Playwright Clean Architecture Framework](https://github.com/MokshGupta777/playwright-clean-architecture-framework)
 
-A modular Playwright automation framework designed for maintainability, reusability, and scalable test execution.
+A modular Playwright automation framework built for maintainability, reusability, and scalable test execution.
 
-- 🧩 Page Objects, Flow Layer, Fixtures & Assertions Layer
-- ⚙️ GitHub Actions CI Integration
-- 📊 Allure & Playwright Reporting
-- 🔧 Environment-Based Configuration
-- 🚀 Reusable Components & Maintainable Architecture
+- 🧩 Page Objects, Flow Layer, Fixtures, and Assertions Layer
+- ⚙️ GitHub Actions CI integration
+- 📊 Allure and Playwright reporting
+- 🔧 Environment-based configuration
+- 🚀 Reusable components and maintainable test architecture
 
 ---
 
-## 💼 PROFESSIONAL EXPERIENCE
+## 💼 Professional Experience
 
 ### Software Engineer | Dayal Infosystem
 
@@ -105,7 +108,7 @@ A modular Playwright automation framework designed for maintainability, reusabil
 
 ---
 
-## 🎓 EDUCATION
+## 🎓 Education
 
 **B.Tech in Computer Science and Engineering**
 
@@ -115,14 +118,14 @@ Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow
 
 ---
 
-## 🤝 CONNECT WITH ME
+## 🤝 Let's Connect
 
-<div align="center">
+- 💼 LinkedIn: [Moksh Gupta](https://linkedin.com/in/mokshgupta22)
+- 💻 GitHub: [MokshGupta777](https://github.com/MokshGupta777)
+- 📧 Email: [mokshgupta2025@gmail.com](mailto:mokshgupta2025@gmail.com)
 
-[![GitHub](https://img.shields.io/badge/GitHub-00FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MokshGupta777)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00FF88?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/mokshgupta22)
-[![Email](https://img.shields.io/badge/Email-00FF88?style=for-the-badge&logo=gmail&logoColor=black)](mailto:mokshgupta2025@gmail.com)
+---
 
-### 🟢 Building Reliable Software Through Scalable Test Automation.
-
-</div>
+<p align="center">
+  <i>Building reliable software through scalable test automation.</i>
+</p>
