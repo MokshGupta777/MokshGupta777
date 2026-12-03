@@ -1,202 +1,128 @@
-&#x20;\<h1 align="center">MOKSH GUPTA\</h1>
+# Moksh Gupta
 
-\<h3 align="center">Automation Engineer | AI Builder | Tool Developer\</h3>
+**Automation Engineer · AI Builder · Tool Developer**
 
-\<p align="center">
-&#x20; \<b>BUILD • AUTOMATE • INNOVATE\</b>
-\</p>
+> Build reliable automation. Create useful tools. Explore practical AI solutions.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/MokshGupta777](https://github.com/MokshGupta777)">GitHub\</a>
-&#x20; \&nbsp; | \&nbsp;
-&#x20; \<a href="[https://linkedin.com/in/mokshgupta22](https://linkedin.com/in/mokshgupta22)">LinkedIn\</a>
-&#x20; \&nbsp; | \&nbsp;
-&#x20; \<a href="mailto\:mokshgupta2025\@gmail.com">Email\</a>
-\</p>
+[GitHub](https://github.com/MokshGupta777) · [LinkedIn](https://linkedin.com/in/mokshgupta22) · [Email](mailto:mokshgupta2025@gmail.com)
 
 ---
 
-## 🟢 ABOUT ME
+## About Me
 
-I'm Moksh Gupta, an Automation Engineer passionate about building scalable automation frameworks, intelligent tools, and AI-powered solutions.
+I'm Moksh Gupta, a software engineer focused on test automation, framework design, and practical tooling.
 
-I enjoy solving practical engineering problems through clean architecture, reusable components, scripting, and workflow automation.
+I enjoy turning repetitive processes into reliable workflows and building maintainable solutions with clean architecture. Alongside automation engineering, I'm exploring how AI can power useful tools and creative workflows.
 
-My interests combine three areas:
-
-- **Test Automation:** Building reliable and maintainable automation frameworks.
-- **AI & Automation:** Exploring AI-powered applications and automated workflows.
-- **Tool Development:** Creating useful scripts, utilities, and developer-focused tools.
-
-> My approach: Automate repetitive work. Build smarter systems. Keep improving.
-
----
-
-## 🎮 PLAY MY SNAKE GAME
-
-\<p align="center">
-&#x20; \<a href="[https://mokshgupta777.github.io/MokshGupta777/](https://mokshgupta777.github.io/MokshGupta777/)">
-&#x20;   \<b>▶ OPEN SNAKE ARCADE\</b>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; A responsive Snake Game built with pure HTML, CSS and JavaScript.
-\</p>
-
-\<p align="center">
-&#x20; \<code>Keyboard Controls\</code> \&nbsp;
-&#x20; \<code>Mobile Controls\</code> \&nbsp;
-&#x20; \<code>Score Tracking\</code> \&nbsp;
-&#x20; \<code>High Score\</code>
-\</p>
+**What I focus on**
+- Designing maintainable Playwright and Cypress automation frameworks.
+- Building reusable components, fixtures, and testing utilities.
+- Automating UI and API workflows and integrating tests into CI/CD.
+- Exploring AI-powered applications, video-generation workflows, and social-media automation.
+- Developing tools that solve practical problems.
 
 ---
 
-## ⚙️ WHAT I BUILD
+## Play Something
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>🧪 TEST AUTOMATION\</h3>
-&#x20;     \<ul>
-&#x20;       \<li>Playwright Automation\</li>
-&#x20;       \<li>Cypress Automation\</li>
-&#x20;       \<li>UI & API Testing\</li>
-&#x20;       \<li>Scalable Test Frameworks\</li>
-&#x20;       \<li>Reusable Test Components\</li>
-&#x20;       \<li>CI/CD Integration\</li>
-&#x20;     \</ul>
-&#x20;   \</td>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>🤖 AI & AUTOMATION\</h3>
-&#x20;     \<ul>
-&#x20;       \<li>AI Video Generation\</li>
-&#x20;       \<li>Social Media Automation\</li>
-&#x20;       \<li>Workflow Automation\</li>
-&#x20;       \<li>AI-powered Utilities\</li>
-&#x20;       \<li>Custom Scripts & Tools\</li>
-&#x20;       \<li>Process Optimization\</li>
-&#x20;     \</ul>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>🏗️ FRAMEWORK ENGINEERING\</h3>
-&#x20;     \<ul>
-&#x20;       \<li>Framework Architecture\</li>
-&#x20;       \<li>Page Object Model\</li>
-&#x20;       \<li>Custom Fixtures\</li>
-&#x20;       \<li>Parallel Execution\</li>
-&#x20;       \<li>Data-driven Testing\</li>
-&#x20;     \</ul>
-&#x20;   \</td>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>🛠️ TOOL DEVELOPMENT\</h3>
-&#x20;     \<ul>
-&#x20;       \<li>Developer Utilities\</li>
-&#x20;       \<li>Automation Scripts\</li>
-&#x20;       \<li>Reusable Components\</li>
-&#x20;       \<li>Custom Engineering Solutions\</li>
-&#x20;       \<li>Productivity Tools\</li>
-&#x20;     \</ul>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+### Snake Arcade
+
+A small, responsive Snake game built with vanilla HTML, CSS, and JavaScript. It lives in this same repository as `index.html`.
+
+**[▶ Play Snake Arcade](https://mokshgupta777.github.io/MokshGupta777/)**
+
+Controls: Arrow keys / WASD on desktop · Swipe or directional buttons on mobile.
 
 ---
 
-## 🛠️ TECHNOLOGY STACK
+## What I Build
 
-**Languages**
+| Test Automation | AI & Workflow Automation |
+|---|---|
+| Playwright and Cypress frameworks | AI-powered workflow experiments |
+| UI and API test automation | AI video-generation workflows |
+| Page Object Model and custom fixtures | Social-media automation scripts |
+| Reusable components and parallel execution | Custom scripts and utilities |
+| CI/CD test integration | Process automation |
 
-`TypeScript` `JavaScript` `Python` `SQL`
-
-**Automation & Testing**
-
-`Playwright` `Cypress` `Postman` `Allure`
-
-**DevOps & CI/CD**
-
-`Git` `GitHub Actions` `GitLab CI/CD` `Jenkins` `Docker`
-
-**Database & Development Tools**
-
-`MySQL` `VS Code`
-
-**Engineering Concepts**
-
-`OOP` `POM` `Custom Fixtures` `Reusable Components` `Parallel Execution` `UI Testing` `API Testing` `Data-driven Testing` `SDLC` `STLC` `Agile` `Scrum`
+| Framework Engineering | Developer Tools |
+|---|---|
+| Clean and modular architecture | Practical developer utilities |
+| Data-driven testing | Reusable components |
+| Maintainable test design | Custom automation scripts |
+| Test reporting and debugging | Productivity-focused tools |
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## Technology Stack
 
-### 01. Playwright Clean Architecture Framework
+**Languages**  
+`TypeScript` · `JavaScript` · `Python` · `SQL`
 
-A TypeScript-based Playwright framework focused on clean architecture, maintainability, reusable components, and scalable test automation.
+**Automation & Testing**  
+`Playwright` · `Cypress` · `Postman` · `Allure`
 
-**Technologies:** TypeScript · Playwright
+**CI/CD & DevOps**  
+`Git` · `GitHub Actions` · `GitLab CI/CD` · `Jenkins` · `Docker`
 
-[View Repository →](https://github.com/MokshGupta777/playwright-clean-architecture-framework)
+**Database & Development**  
+`MySQL` · `VS Code`
 
-### 02. AI Video Generation Engine
-
-Exploring automated video creation workflows powered by AI technologies.
-
-**Focus:** AI · Video Generation · Workflow Automation
-
-*Add the project repository link when it is published.*
-
-### 03. Social Media Automation
-
-Developing automation scripts and workflows to simplify repetitive social media operations.
-
-**Focus:** JavaScript · Scripting · Workflow Automation
-
-*Add the project repository link when it is published.*
-
-### 04. Developer Tools & Frameworks
-
-Building practical utilities, reusable components, and custom automation solutions.
-
-**Focus:** Tool Development · Framework Design · Engineering
+**Engineering Concepts**  
+`OOP` · `Page Object Model` · `Custom Fixtures` · `Reusable Components` · `Parallel Execution` · `Data-Driven Testing` · `UI/API Testing` · `SDLC/STLC` · `Agile/Scrum`
 
 ---
 
-## 📈 ENGINEERING HIGHLIGHTS
+## Featured Project
 
-| Area                  |       Achievement |
-| --------------------- | ----------------: |
-| Regression Coverage   |         20% → 95% |
-| Application Coverage  |         50+ pages |
-| CI Pipeline Runtime   |  9 hours → 1 hour |
-| Automation Frameworks | 1,200+ test cases |
-| Test Flakiness        |    Reduced by 40% |
-| REST API Testing      |     25+ endpoints |
+### Playwright Clean Architecture Framework
 
----
+A TypeScript and Playwright framework focused on maintainable structure, reusable components, and scalable test automation.
 
-## 🎯 CURRENT FOCUS
+**Tech:** TypeScript · Playwright
 
-- Building scalable Playwright automation frameworks.
-- Exploring practical AI-powered applications.
-- Developing useful automation tools and scripts.
-- Improving software architecture and code quality.
-- Combining AI with automation to solve real problems.
+[View the repository](https://github.com/MokshGupta777/playwright-clean-architecture-framework)
 
 ---
 
-## 🤝 LET'S CONNECT
+## Other Areas I'm Building In
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/MokshGupta777](https://github.com/MokshGupta777)">GitHub Profile\</a>
-&#x20; \&nbsp; • \&nbsp;
-&#x20; \<a href="[https://linkedin.com/in/mokshgupta22](https://linkedin.com/in/mokshgupta22)">LinkedIn\</a>
-&#x20; \&nbsp; • \&nbsp;
-&#x20; \<a href="mailto\:mokshgupta2025\@gmail.com">Email Me\</a>
-\</p>
+These are areas of active exploration; they are not presented as published repositories yet.
 
-\<p align="center">   \<b>⚡ AUTOMATE THE BORING. BUILD THE EXTRAORDINARY.\</b> \</p>
+- **AI Video Generation Engine** — exploring automated video creation workflows.
+- **Social Media Automation** — developing scripts and workflows for repetitive social-media tasks.
+- **Developer Tools** — building utilities and reusable automation components.
 
-\<p align="center">   \<sub>Designed with logic. Built with curiosity. Powered by automation.\</sub> \</p>
+---
+
+## Selected Automation Impact
+
+| Area | Result |
+|---|---:|
+| Regression coverage | 20% → 95% |
+| Application coverage | 50+ pages |
+| CI pipeline runtime | 9 hours → 1 hour |
+| Automated test cases | 1,200+ |
+| Test flakiness | Reduced by 40% |
+| REST API coverage | 25+ endpoints |
+
+---
+
+## Current Focus
+
+- Improving automation framework architecture and maintainability.
+- Building reliable end-to-end and API automation.
+- Exploring practical AI-powered tools and workflows.
+- Creating small, useful developer tools.
+
+---
+
+## Connect
+
+- **GitHub:** [MokshGupta777](https://github.com/MokshGupta777)
+- **LinkedIn:** [mokshgupta22](https://linkedin.com/in/mokshgupta22)
+- **Email:** [mokshgupta2025@gmail.com](mailto:mokshgupta2025@gmail.com)
+
+---
+
+*Automate the repetitive. Engineer the reliable. Build what is useful.*
